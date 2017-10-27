@@ -1,1 +1,1 @@
-I created the code from the paper Lin et al 2010 [A New Statistic to Evaluate Imputation Reliability](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009697#s1)
+I created the code from the paper Lin et al 2010 [A New Statistic to Evaluate Imputation Reliability](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009697#s1). Additionally, I adapted the algorithm and developed a new method for correcting bias originated from the discrepancy of genotype imputation accuracy due to platform differences. 
