@@ -1,1 +1,1 @@
-I created the code from the paper Lin et al 2010
+I created the code from the paper Lin et al 2010 <http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009697#s1>
