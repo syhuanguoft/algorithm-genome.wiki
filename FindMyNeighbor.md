@@ -27,3 +27,4 @@ Data prep for function `FindMyNeighbor`:
 5 10907208    ref
 6 10910347    ref
 ```
+**FindMyNeighbor.2** is updated version of **FindMyNeighbor**. When an `inf` marker falls on a `ref` marker, `FindMyNeighbor` will report 0 for the nearest neighbor/ position, while `FindMyNeighbor.2` will keep searching the next `ref` position that has a non-zero distance to the `inf` marker.
