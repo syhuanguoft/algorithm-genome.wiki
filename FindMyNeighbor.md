@@ -9,7 +9,7 @@ The idea of this algorithm is to improve searching efficiency. It jump-searches 
 ``` 
 for marker `i`  look for the neighboring `j` ref marker  
  starting from the first marker position, define the first marker, not necessarily the first row in the data  
- `i` is the rank of the rows of the data frame not the position number.   
+ `i` is the rank of the rows of the data frame, not the genetic position.   
 
 Data prep for function `FindMyNeighbor`:   
  variables:    
