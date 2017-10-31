@@ -15,7 +15,7 @@ Data prep for function `FindMyNeighbor`:
  variables:    
  `source` <- indicating inference or reference; MUST be character string with 'inf' or 'ref'.   
  `pos` <- indicating the BP position; MUST be order from min to max; MUST be numeric    
-  need to sort the rownames before running
+
 
 
 ```
