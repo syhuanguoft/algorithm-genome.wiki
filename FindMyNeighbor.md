@@ -14,7 +14,7 @@ for marker `i`  look for the neighboring `j` ref marker
 Data prep for function `FindMyNeighbor`:   
  variables:    
  `source` <- indicating inference or reference; MUST be character string with 'inf' or 'ref'.   
- `pos` <- indicating the BP position; MUST be order from min to max; MUST be numeric    
+ `pos` <- indicating the BP position; MUST be numeric    
 
 
 
